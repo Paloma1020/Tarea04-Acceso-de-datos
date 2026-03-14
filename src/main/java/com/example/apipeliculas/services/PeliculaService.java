@@ -84,9 +84,6 @@ public class PeliculaService {
         Optional<Usuario> usuarioOpt = usuarioRepository.findByUserName(dto.getUserName());
         Optional<Pelicula> peliculaOpt = peliculasRepository.findById(peliculaId);
 
-        System.out.println("Usuario encontrado: " + usuarioOpt.isPresent());
-        System.out.println("Pelicula encontrada: " + peliculaOpt.isPresent());
-
         if(usuarioOpt.isPresent() && peliculaOpt.isPresent()){
 
             Pelicula pelicula = peliculaOpt.get();
